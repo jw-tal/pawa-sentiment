@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-11-30T21:53:52.056787",
-  "lastUpdated": "30/11/2026, 21:53:52",
+  "timestamp": "2026-12-02T06:27:20.475174",
+  "lastUpdated": "02/12/2026, 06:27:20",
   "stats": {
-    "total": 7,
-    "positive": 4,
+    "total": 3,
+    "positive": 2,
     "negative": 0,
-    "neutral": 3,
-    "positive_pct": 57.1,
+    "neutral": 1,
+    "positive_pct": 66.7,
     "negative_pct": 0.0,
-    "neutral_pct": 42.9,
+    "neutral_pct": 33.3,
     "average_score": 0.0
   },
   "recommendations": [
-    "✓ Healthy positive engagement (57.1%). Build on this momentum by responding to comments and creating similar content.",
-    "🎬 Early-stage engagement (7 comments). Focus on consistent posting and cross-platform promotion to build audience."
+    "✓ Strong positive sentiment (66.7%) - PNG audience highly engaged. Found 1 high-confidence positive comments. Continue current content strategy and increase posting frequency.",
+    "🎬 Early-stage engagement (3 comments). Focus on consistent posting and cross-platform promotion to build audience."
   ],
   "topPositive": [
     {
@@ -25,18 +25,6 @@
     {
       "text": "Thank you for this, my Grandfather and Grand Uncle served as far as Buna as Carriers.",
       "author": "@kennethbale9680",
-      "score": 1.2,
-      "confidence": "medium"
-    },
-    {
-      "text": "Educational and very informative, keep up the good work",
-      "author": "@SaubTabil",
-      "score": 3.12,
-      "confidence": "high"
-    },
-    {
-      "text": "Well done young girl.",
-      "author": "@fainact6572",
       "score": 1.2,
       "confidence": "medium"
     }
@@ -121,135 +109,6 @@
       "author": "@MickNacMacFeegle-m1d",
       "video_id": "UyaBQgBpxnM",
       "video_title": "The WWII Battle of Buna &amp; PNG’s Forgotten Heroes #Shorts #PapuaNewGuinea #PawaNius #History",
-      "sentiment": "Neutral",
-      "sentiment_score": 0.0,
-      "confidence": "low",
-      "details": {
-        "positive_score": 0.0,
-        "negative_score": 0.0,
-        "total_magnitude": 0.0,
-        "context_modifiers": {
-          "has_negation": false,
-          "has_amplifier": false,
-          "has_diminisher": false,
-          "has_brand": false,
-          "has_location": false,
-          "exclamation_count": 0,
-          "is_all_caps": false,
-          "has_question": false
-        },
-        "matched_terms": {
-          "positive": [],
-          "negative": []
-        }
-      }
-    },
-    {
-      "text": "Educational and very informative, keep up the good work",
-      "author": "@SaubTabil",
-      "video_id": "9EZNjyBLlF4",
-      "video_title": "How PNG’s Southern Region Got Its Names #PapuaNewGuinea #PawaNius #History",
-      "sentiment": "Positive",
-      "sentiment_score": 3.12,
-      "confidence": "high",
-      "details": {
-        "positive_score": 3.12,
-        "negative_score": 0.0,
-        "total_magnitude": 3.12,
-        "context_modifiers": {
-          "has_negation": false,
-          "has_amplifier": true,
-          "has_diminisher": false,
-          "has_brand": false,
-          "has_location": false,
-          "exclamation_count": 0,
-          "is_all_caps": false,
-          "has_question": false
-        },
-        "matched_terms": {
-          "positive": [
-            {
-              "term": "good",
-              "weight": 1.2,
-              "count": 1
-            },
-            {
-              "term": "informative",
-              "weight": 1.2,
-              "count": 1
-            }
-          ],
-          "negative": []
-        }
-      }
-    },
-    {
-      "text": "❤",
-      "author": "@obitotevez",
-      "video_id": "9EZNjyBLlF4",
-      "video_title": "How PNG’s Southern Region Got Its Names #PapuaNewGuinea #PawaNius #History",
-      "sentiment": "Neutral",
-      "sentiment_score": 0.0,
-      "confidence": "low",
-      "details": {
-        "positive_score": 0.0,
-        "negative_score": 0.0,
-        "total_magnitude": 0.0,
-        "context_modifiers": {
-          "has_negation": false,
-          "has_amplifier": false,
-          "has_diminisher": false,
-          "has_brand": false,
-          "has_location": false,
-          "exclamation_count": 0,
-          "is_all_caps": false,
-          "has_question": false
-        },
-        "matched_terms": {
-          "positive": [],
-          "negative": []
-        }
-      }
-    },
-    {
-      "text": "Well done young girl.",
-      "author": "@fainact6572",
-      "video_id": "9EZNjyBLlF4",
-      "video_title": "How PNG’s Southern Region Got Its Names #PapuaNewGuinea #PawaNius #History",
-      "sentiment": "Positive",
-      "sentiment_score": 1.2,
-      "confidence": "medium",
-      "details": {
-        "positive_score": 1.2,
-        "negative_score": 0.0,
-        "total_magnitude": 1.2,
-        "context_modifiers": {
-          "has_negation": false,
-          "has_amplifier": false,
-          "has_diminisher": false,
-          "has_brand": false,
-          "has_location": false,
-          "exclamation_count": 0,
-          "is_all_caps": false,
-          "has_question": false
-        },
-        "matched_terms": {
-          "positive": [
-            {
-              "term": "well done",
-              "weight": 1.2,
-              "count": 1
-            }
-          ],
-          "negative": []
-        }
-      }
-    },
-    {
-      "text": "Alotau means peaceful bay",
-      "author": "@jeffreyevennett1375",
-      "video_id": "9EZNjyBLlF4",
-      "video_title": "How PNG’s Southern Region Got Its Names #PapuaNewGuinea #PawaNius #History",
       "sentiment": "Neutral",
       "sentiment_score": 0.0,
       "confidence": "low",
